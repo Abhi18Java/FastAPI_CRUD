@@ -1,9 +1,9 @@
 from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
-import schemas, crud
+import schemas
 from database import get_db
 from typing import List
-from crud.department import get_department, get_all_departments, create_department
+from crud import department as crud
 
 router = APIRouter()
 

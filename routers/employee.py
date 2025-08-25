@@ -1,8 +1,9 @@
 from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
-import schemas, crud
+import schemas
 from database import get_db
 from typing import List
+from crud import employee as crud
 
 router = APIRouter()
 
